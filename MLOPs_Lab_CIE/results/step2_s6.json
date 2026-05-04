@@ -1,0 +1,7 @@
+{
+    "registered_model_name": "soundforge-mix-quality-score-predictor",
+    "version": 1,
+    "run_id": "06d87a82a9384a1f80dcd57ecacf3504",
+    "source_metric": "rmse",
+    "source_metric_value": 6.262605704491027
+}

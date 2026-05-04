@@ -1,0 +1,22 @@
+{
+    "experiment_name": "soundforge-mix-quality-score",
+    "models": [
+        {
+            "name": "Ridge",
+            "mae": 5.527735926606138,
+            "rmse": 6.262605704491027,
+            "r2": 0.42469555087903466,
+            "mape": 9.250158154999186
+        },
+        {
+            "name": "GradientBoosting",
+            "mae": 9.629212167199931,
+            "rmse": 10.825941824198882,
+            "r2": -0.7191705863162641,
+            "mape": 15.84558963404217
+        }
+    ],
+    "best_model": "Ridge",
+    "best_metric_name": "rmse",
+    "best_metric_value": 6.262605704491027
+}
